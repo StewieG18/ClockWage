@@ -1,0 +1,14 @@
+* text=auto
+*.cs text eol=crlf
+*.csproj text eol=crlf
+*.sln text eol=crlf
+*.props text eol=crlf
+*.sql text eol=lf
+*.md text eol=lf
+*.png binary
+*.mdb binary
+*.xls binary
+*.xlsx binary
+samples/*.dat -text
+samples/*.csv -text
+samples/*.txt -text
